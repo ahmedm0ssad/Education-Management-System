@@ -1,5 +1,10 @@
 # Education Management System
 
+[![.NET](https://img.shields.io/badge/.NET-8-512BD4?style=flat&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
+[![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-Razor%20Pages-512BD4?style=flat)](https://dotnet.microsoft.com/apps/aspnet)
+[![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
+
 A web-based education management platform built with **ASP.NET Core Razor Pages** (C# / .NET 8) and **SQL Server**, supporting courses, instructors, students, guest users, JTAs (Junior Teaching Assistants), assessments, discussions, feedback, notifications, and support tickets.
 
 ## Features
